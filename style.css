@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color: crimson;
+}
+
+.container{
+    background-color: rgb(0, 255, 128);
+    display: flex; /*Ativa o flex box = se adaptar ao tamanho do elemento*/
+    flex-direction: row;
+    /*Define a direção:
+    row = linha (padrão)
+    column = coluna*/
+
+    /*Alinhamento dos itens no eixo principal*/
+    justify-content: space-evenly;
+    /*
+    
+    center = centraliza
+    flex-star = alinha no começo do eixo principal
+    flex-end = alinha no final do eixo principal
+    space-between = espaço entre os itens
+    space-around = espaço ao redor dos itens
+    space-evelyn = espaço igual entre todos
+
+    */
+    height: 50vh; /*Altura da tela*/
+    /* Alinhamento do meu eixo transversal*/
+    align-items: flex-start; 
+    /*stretch = padrão
+    center = centraliza
+    flex-star = alinha no inicio do cross axis
+    flex-end = alinha no final do cross axis*/
+}
+
+.item{
+    border: solid 1px blue;
+    background-color: seagreen;
+    margin: 5px;
+    padding: 10px;
+}
